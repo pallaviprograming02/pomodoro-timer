@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #9370DB;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.timer-display {
+    margin: 30px 0;
+}
+
+.time {
+    font-size: 80px;
+    font-weight: bold;
+    color: #667eea;
+    font-family: 'Courier New', monospace;
+    margin-bottom: 10px;
+}
+
+.session-type {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.timer-display.break-session .session-type {
+    color: #764ba2;
+}
+
+.timer-display.break-session .time {
+    color: #764ba2;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.btn {
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.btn-start {
+    background-color: #667eea;
+    color: white;
+    flex: 1;
+}
+
+.btn-start:hover {
+    background-color: #5568d3;
+    transform: scale(1.05);
+}
+
+.btn-pause {
+    background-color: #ff9800;
+    color: white;
+    flex: 1;
+}
+
+.btn-pause:hover {
+    background-color: #e68900;
+    transform: scale(1.05);
+}
+
+.btn-reset {
+    background-color: #f44336;
+    color: white;
+    flex: 1;
+}
+
+.btn-reset:hover {
+    background-color: #da190b;
+    transform: scale(1.05);
+}
+
+.info {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #eee;
+    color: #666;
+    font-size: 16px;
+}
+
+.info span {
+    font-weight: bold;
+    color: #667eea;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .time {
+        font-size: 60px;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
